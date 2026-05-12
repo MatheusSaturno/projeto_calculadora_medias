@@ -29,7 +29,7 @@ header {
 }
 
 header i {
-    font-size: 2.5em;
+    font-size: 2em;
     color: #667eea;
 }
 
@@ -113,6 +113,11 @@ table tbody tr:nth-child(even) {
 table tbody tr:hover {
     background-color: #e8f4fd;
     transition: background-color 0.3s ease;
+}
+
+table img {
+    max-width: 20px;
+    vertical-align: middle;
 }
 
 .status {
